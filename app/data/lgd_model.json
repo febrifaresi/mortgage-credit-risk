@@ -1,0 +1,119 @@
+{
+ "defaults": 55177,
+ "resolved_defaults": 50728,
+ "loss_terminations_with_lgd": 15125,
+ "crisis_model_on_modern": {
+  "n_liq": 31119,
+  "liq_observed": 0.1711815932388573,
+  "liq_predicted": 0.4598428062171893,
+  "liq_auc": 0.751723951028307,
+  "n_sev": 5131,
+  "sev_observed": 0.40396298945493986,
+  "sev_predicted": 0.5428836135226955,
+  "sev_mae": 0.25467979368526333,
+  "sev_mae_mean_only": 0.30699789681134065
+ },
+ "modern_out_of_time": {
+  "n_liq": 20353,
+  "liq_observed": 0.04593917358620351,
+  "liq_predicted": 0.11298504819550129,
+  "liq_auc": 0.8440860043302895,
+  "n_sev": 953,
+  "sev_observed": 0.26777282631592897,
+  "sev_predicted": 0.3489850537307487,
+  "sev_mae": 0.2516135437696848,
+  "sev_mae_mean_only": 0.33383294965664395
+ },
+ "by_ltv_band": [
+  {
+   "era": "defaults 2005-2011",
+   "ltv_band": "<60",
+   "defaults": 1321,
+   "liquidated": 0.31642694928084786,
+   "severity": 0.5005246027767587,
+   "cured": 0.6222558667676003,
+   "lgd_given_default": 0.15837947309665795
+  },
+  {
+   "era": "defaults 2005-2011",
+   "ltv_band": "60-80",
+   "defaults": 5076,
+   "liquidated": 0.5043341213553979,
+   "severity": 0.5481592886818308,
+   "cured": 0.5460992907801419,
+   "lgd_given_default": 0.2764554332201511
+  },
+  {
+   "era": "defaults 2005-2011",
+   "ltv_band": "80-100",
+   "defaults": 7990,
+   "liquidated": 0.5887359198998748,
+   "severity": 0.5571434366276862,
+   "cured": 0.48685857321652065,
+   "lgd_given_default": 0.3280103536791784
+  },
+  {
+   "era": "defaults 2005-2011",
+   "ltv_band": "100-120",
+   "defaults": 3497,
+   "liquidated": 0.6499857020303117,
+   "severity": 0.5489534913397579,
+   "cured": 0.4235058621675722,
+   "lgd_given_default": 0.35681192045046317
+  },
+  {
+   "era": "defaults 2005-2011",
+   "ltv_band": "120+",
+   "defaults": 1403,
+   "liquidated": 0.7419814682822523,
+   "severity": 0.5358671412524126,
+   "cured": 0.3150392017106201,
+   "lgd_given_default": 0.3976034882706782
+  },
+  {
+   "era": "defaults 2012-2026",
+   "ltv_band": "<60",
+   "defaults": 12241,
+   "liquidated": 0.06674291316068949,
+   "severity": 0.3524100744532123,
+   "cured": 0.9130789968139857,
+   "lgd_given_default": 0.023520874996182866
+  },
+  {
+   "era": "defaults 2012-2026",
+   "ltv_band": "60-80",
+   "defaults": 10758,
+   "liquidated": 0.14612381483547127,
+   "severity": 0.42804414552575853,
+   "cured": 0.8461609964677449,
+   "lgd_given_default": 0.06254744346221346
+  },
+  {
+   "era": "defaults 2012-2026",
+   "ltv_band": "80-100",
+   "defaults": 5958,
+   "liquidated": 0.2985901309164149,
+   "severity": 0.4107354257087006,
+   "cured": 0.7145015105740181,
+   "lgd_given_default": 0.12264154453437032
+  },
+  {
+   "era": "defaults 2012-2026",
+   "ltv_band": "100-120",
+   "defaults": 1102,
+   "liquidated": 0.6252268602540835,
+   "severity": 0.39542781912402786,
+   "cured": 0.41379310344827586,
+   "lgd_given_default": 0.24723209380803557
+  },
+  {
+   "era": "defaults 2012-2026",
+   "ltv_band": "120+",
+   "defaults": 544,
+   "liquidated": 0.6764705882352942,
+   "severity": 0.4389929251266677,
+   "cured": 0.3492647058823529,
+   "lgd_given_default": 0.2969658022915693
+  }
+ ]
+}
