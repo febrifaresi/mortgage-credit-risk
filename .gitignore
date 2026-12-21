@@ -1,0 +1,17 @@
+# Freddie Mac loan-level data may not be redistributed: keep raw and every derived loan-level layer local
+data/raw/*.zip
+data/bronze/
+data/silver/
+data/gold/
+!data/raw/SOURCES.md
+
+# python / tooling
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
