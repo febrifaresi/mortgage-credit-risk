@@ -2,7 +2,7 @@
 
 **Credit risk on 1.07 million Freddie Mac mortgages: PD scorecard, two-regime LGD and a PSAK 71 / IFRS 9 expected credit loss with stress scenarios, back-tested on the books of December 2007 and December 2019.**
 
-[Live app](https://mortgage-credit-risk.streamlit.app) · [Slides (PDF)](deck/mortgage-credit-risk.pdf) · [Model card](docs/model_card.md) · [Data notes](docs/data_notes.md) · [Notebooks](notebooks/)
+[Live app](https://freddie-mortgage-risk.streamlit.app) · [Slides (PDF)](deck/mortgage-credit-risk.pdf) · [Model card](docs/model_card.md) · [Data notes](docs/data_notes.md) · [Notebooks](notebooks/)
 
 ![Python](https://img.shields.io/badge/python-3.11%2B-1E2B24) ![DuckDB](https://img.shields.io/badge/DuckDB-pipeline-1E2B24) ![tests](https://img.shields.io/badge/tests-21%20passing-1E2B24) ![Streamlit](https://img.shields.io/badge/app-Streamlit-B3261E)
 
